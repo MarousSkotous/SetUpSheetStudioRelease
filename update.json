@@ -1,26 +1,26 @@
 {
   "schema": 1,
-  "version": "1.3.0",
-  "publishedAt": "2026-11-30",
+  "version": "1.3.1",
+  "publishedAt": "2026-12-03",
   "notes": {
-    "en": "Adds multiple draggable report images with resize and remove controls, plus direct PDF export that preserves the HTML report layout and photo orientation.",
-    "cs": "Přidává více přetahovatelných obrázků v reportu s nastavením velikosti a odstraněním a přímý export PDF, který zachová vzhled HTML reportu i orientaci fotografií.",
-    "de": "Fügt mehrere verschiebbare Berichtsbilder mit Größenänderung und Entfernen sowie einen direkten PDF-Export hinzu, der HTML-Layout und Fotoausrichtung beibehält.",
-    "es": "Añade varias imágenes arrastrables al informe con controles de tamaño y eliminación, además de exportación directa a PDF que conserva el diseño HTML y la orientación de las fotos.",
-    "fr": "Ajoute plusieurs images déplaçables dans le rapport avec redimensionnement et suppression, ainsi qu'un export PDF direct qui conserve la mise en page HTML et l'orientation des photos."
+    "en": "Adds an option to refresh CAM data and select the active Fusion setup whenever Setup Sheet Studio is opened, while preserving unsaved report edits.",
+    "cs": "Přidává volbu, která při otevření Setup Sheet Studio obnoví CAM data a vybere aktivní setup ve Fusionu, aniž přepíše neuložené úpravy reportu.",
+    "de": "Fügt eine Option hinzu, die beim Öffnen von Setup Sheet Studio die CAM-Daten aktualisiert und das aktive Fusion-Setup auswählt, ohne ungespeicherte Berichtsänderungen zu überschreiben.",
+    "es": "Añade una opción para actualizar los datos CAM y seleccionar la configuración activa de Fusion al abrir Setup Sheet Studio, conservando los cambios no guardados del informe.",
+    "fr": "Ajoute une option qui actualise les données FAO et sélectionne la configuration Fusion active à l'ouverture de Setup Sheet Studio, sans écraser les modifications non enregistrées du rapport."
   },
   "platforms": {
     "windows": {
-      "filename": "SetupSheetStudio-1.3.0-Windows.exe",
-      "url": "https://github.com/MarousSkotous/SetUpSheetStudioRelease/releases/download/v1.3.0/SetupSheetStudio-1.3.0-Windows.exe",
-      "sha256": "e9738e83218cdec6002b4e19cab0e3e44b9fa5e7f2ce511e9f154694ee28a26c",
-      "size": 264103
+      "filename": "SetupSheetStudio-1.3.1-Windows.exe",
+      "url": "https://github.com/MarousSkotous/SetUpSheetStudioRelease/releases/download/v1.3.1/SetupSheetStudio-1.3.1-Windows.exe",
+      "sha256": "de09f16be20a5bf9d34efa30c8162ef8a7db132c71a578a7ba94ac28d4419cbe",
+      "size": 264887
     },
     "macos": {
-      "filename": "SetupSheetStudio-1.3.0-macOS.pkg",
-      "url": "https://github.com/MarousSkotous/SetUpSheetStudioRelease/releases/download/v1.3.0/SetupSheetStudio-1.3.0-macOS.pkg",
-      "sha256": "99dc1e0c34bb13a51fa3d179cec7afb908a75e973c0eb2d1192789b21aef4ce9",
-      "size": 204151
+      "filename": "SetupSheetStudio-1.3.1-macOS.pkg",
+      "url": "https://github.com/MarousSkotous/SetUpSheetStudioRelease/releases/download/v1.3.1/SetupSheetStudio-1.3.1-macOS.pkg",
+      "sha256": "ed38316bd1ef0479cee61a4eab4b2717e4d194a2c591f8968a9eec9efb37ac8c",
+      "size": 205128
     }
   }
 }
